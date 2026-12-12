@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:35:47Z",
+  "updated": "2026-12-12T12:30:50Z",
   "departure_date": "2027-01",
   "currency": "USD",
   "tiers": {
@@ -7,10 +7,10 @@
     "retirement": "🌍 International Retirement Destinations"
   },
   "summary": {
-    "routes_tracked": 10,
-    "great_deals": 4,
+    "routes_tracked": 11,
+    "great_deals": 3,
     "cheapest": 53.0,
-    "average": 159.5
+    "average": 177.18
   },
   "logos": {
     "B6": "data:image/png;base64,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",
@@ -37,24 +37,6 @@
       "rating": "great",
       "trend": "flat",
       "median_price": 85.0
-    },
-    {
-      "route": "CHI-ORL",
-      "label": "Chicago → Orlando",
-      "origin": "CHI",
-      "destination": "ORL",
-      "price": 60.0,
-      "currency": "USD",
-      "airline": "Frontier",
-      "airline_code": "F9",
-      "airline_url": "https://www.flyfrontier.com",
-      "link": "https://www.aviasales.com/search/CHI0501ORL1?t=F917991708601799193060000310MDWATLMCO_b28f85c892c5f65feec0eb4c77ffc601_4962&search_date=05122026&expected_price_uuid=01a244fe-793f-8030-a1bd-ee14e28433e1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UaoJMvS863SGKPv-8lVVtA&expected_price_source=share&expected_price_currency=usd&expected_price=60",
-      "nonstop": false,
-      "departure_date": "2027-01-05",
-      "tier": "domestic",
-      "rating": "great",
-      "trend": "flat",
-      "median_price": 84.0
     },
     {
       "route": "CHI-LAS",
@@ -129,6 +111,24 @@
       "median_price": 122.0
     },
     {
+      "route": "CHI-ORL",
+      "label": "Chicago → Orlando",
+      "origin": "CHI",
+      "destination": "ORL",
+      "price": 113.0,
+      "currency": "USD",
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "airline_url": "https://www.flyfrontier.com",
+      "link": "https://www.aviasales.com/search/CHI0201ORL1?t=F917989221001798935900000170MDWMCO_62bdcff38e5dc71381fcc3009f471318_9320&search_date=10122026&expected_price_uuid=01a26245-438c-8040-6f24-22d0a28fc373&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dr2Fmx2qUUyzpgVCdPI92w&expected_price_source=share&expected_price_currency=usd&expected_price=113",
+      "nonstop": true,
+      "departure_date": "2027-01-02",
+      "tier": "domestic",
+      "rating": "high",
+      "trend": "up",
+      "median_price": 84.0
+    },
+    {
       "route": "MKE-ORL",
       "label": "Milwaukee → Orlando",
       "origin": "MKE",
@@ -142,9 +142,9 @@
       "nonstop": true,
       "departure_date": "2027-01-08",
       "tier": "domestic",
-      "rating": "great",
+      "rating": "good",
       "trend": "flat",
-      "median_price": 183.0
+      "median_price": 145.0
     },
     {
       "route": "CHI-CUN",
@@ -163,6 +163,24 @@
       "rating": "good",
       "trend": "flat",
       "median_price": 197.0
+    },
+    {
+      "route": "CHI-SJO",
+      "label": "Chicago → San José, Costa Rica",
+      "origin": "CHI",
+      "destination": "SJO",
+      "price": 301.0,
+      "currency": "USD",
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "airline_url": "https://www.flyfrontier.com",
+      "link": "https://www.aviasales.com/search/CHI1101SJO1?t=F917997065401799790720001403ORDSJUPTYSJO_ded7390a8b1d1254f7adddb6cbd3d4f8_24945&search_date=12122026&expected_price_uuid=01a269f0-6504-8040-ac86-0eabe954ae7c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MYjOAhwmYB2qNk3KzxGP3w&expected_price_source=share&expected_price_currency=usd&expected_price=301",
+      "nonstop": false,
+      "departure_date": "2027-01-11",
+      "tier": "retirement",
+      "rating": "great",
+      "trend": "down",
+      "median_price": 400.0
     },
     {
       "route": "CHI-LIS",
